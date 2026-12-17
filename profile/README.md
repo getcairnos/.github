@@ -1,5 +1,7 @@
 <div align="center">
 
+🌐 **[简体中文](https://github.com/getcairnos/router)** · **[繁體中文 (香港)](https://github.com/getcairnos/router/blob/main/README.zh-HK.md)** · **[English](https://github.com/getcairnos/router/blob/main/README.en.md)**
+
 # CairnOS（成蹊）— AI 路由器系统与本地 AI 网关生态
 
 **Smart AI Router OS & Local AI Gateway Ecosystem**
