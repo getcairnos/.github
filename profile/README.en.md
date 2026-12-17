@@ -18,31 +18,36 @@
 
 ---
 
-> **Manage your network in plain language. No networking background required—plug in an Ethernet cable and go; tell the AI what you need.**
->
-> **A router is a road; a gateway is an intersection with access control and a ledger.** CairnOS has the form factor of a router and the capabilities of an enterprise AI gateway—it does not merely forward packets; it governs **which device takes which channel, who is allowed where, whether traffic ever leaks, and exactly how much AI spend occurs**.
+> **The biggest fear of tinkering with a router is bringing down your entire office or home network.** Traditional router systems suffer from fragile cores and conflicting plugins—one bad install can crash the whole network. **CairnOS solves this from the architecture up:**
+
+## Three Core Pillars
+
+### 1. Microkernel Architecture: Rock-Solid Stability—Tinker Without Breaking the Network
+Built on the mature OpenWrt ecosystem, the **CairnOS Microkernel** cleanly isolates the core networking base from upper-layer extensions. With a lean, conflict-free core, configuration snapshots, and one-click undo recovery, your router stays rock-solid and online 24/7 no matter how much you customize it.
+
+### 2. Open Interfaces & Native AI Guidance: Let AI Truly Operate Your Router
+On top of the microkernel, CairnOS exposes clean standard interfaces and **MCP capabilities** so AI can directly invoke router controls. Even the WebUI is built with **AI guidance and structured recognition**—describe what you want in plain language to safely diagnose and configure your network, with full white-box visibility, step-by-step verification, and one-click rollback.
+
+### 3. One-Click AI Custom Plugins: Need a Feature? Have AI Build It
+Love customizing or need a specialized workflow? No need to wait for official updates or gamble on conflicting third-party packages. Built on CairnOS's open plugin specification, **have AI generate your own custom plugin in one click**—running isolated without touching the core OS, hot-updatable without reflashing firmware, and cleanly removable with zero leftovers.
+
+## Enterprise-Grade Capabilities
+
+- **Ready Out of the Box**: The "100-Point AI Guardian" health dashboard gives instant visibility; both the App Store and Cairn AI Assistant ship as decoupled default core plugins—enabled at factory with hot updates, and freely toggleable on demand.
+- **Anti-Drift & Zero-Leak Perimeter**: 1-to-1 exit IP anchoring with sub-second circuit breaking on unexpected drift (prefer clean cutoff over silent drift), 5-minute active witness checks with exportable zero-leak witness reports, bidirectional `MAC↔IP` anti-drift locks, new-device admission approval, and multi-subnet isolation.
+- **Precision AI Spend Accounting & Anti-Burn Radar**: Tamper-free byte-level passthrough, real-time multi-provider list-price accounting, peak/off-peak & Batch billing accuracy, in-flight reservation, and four spend anomaly radars (spike alerts, retry-loop deduplication, long-thinking monitoring, and Cache-miss Top 10).
 
 ## The Story Behind `Cairn`
 
 - **Waymarker at the Fork**: A *cairn* is a stack of stones hikers build at mountain forks to guide travelers safely onto the right trail—silent, steady, and dependable.
 - **Built Around AI**: **`AI`** sits naturally at the heart of the word **`C·AI·R·N`**—**C**onnected **AI** **R**outing **N**etwork.
 
-## Three-Layer Architecture
-
-1. **Zero-Friction Out of the Box**: Plug in and start immediately. The "100-Point AI Guardian" dashboard gives instant clarity with automatic disconnect prevention and zero-leak protection. Manage everything in plain language without touching raw network parameters.
-2. **Cloud Smart Routing Intelligence**: Evolves continuously like live traffic navigation and security signature feeds—detecting link congestion and resolution anomalies in real time while updating optimal routing intelligence silently in the background.
-3. **Clean Microkernel Extensions + Enterprise Gateway Control**:
-   - **Decoupled Default Core Plugins**: Both the App Store and Cairn AI Assistant ship as decoupled default plugins—enabled out of the box with firmware-free hot updates, and freely toggleable on demand to keep the microkernel core lean;
-   - **Anti-Drift & Zero-Leak Perimeter**: 1-to-1 dedicated channel pinning with sub-second circuit breaking on unexpected drift (prefer clean cutoff over silent drift), 5-minute active witness checks with exportable zero-leak witness reports, bidirectional `MAC↔IP` anti-drift locks, new-device admission approval, and multi-subnet isolation;
-   - **Precision AI Spend Accounting & Anti-Burn Radar**: Tamper-free byte-level passthrough, real-time multi-provider list-price accounting, peak/off-peak & Batch billing accuracy, in-flight reservation, and four spend anomaly radars (spike alerts, retry-loop deduplication, long-thinking monitoring, and Cache-miss Top 10);
-   - **White-Box Management & MCP Operations**: 1:1 visual WebUI mapping for every AI-accessible setting (zero black-box state), structured change receipts with spotlight jump-to-verify, and one-click undo via snapshot restore.
-
 ## Ecosystem Repositories
 
 | Repository | Role | Description |
 | --- | --- | --- |
 | [`getcairnos/router`](https://github.com/getcairnos/router/blob/main/README.en.md) | **OS & Firmware** | CairnOS AI Router firmware releases, documentation, FAQ, and issue tracker |
-| [`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.en.md) | **Official App Registry** | Pure-white plugin registry (`registry.json`), SHA-256 verification schema, and on-demand extensions |
+| [`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.en.md) | **Official App Registry** | Pure-white plugin registry (`registry.json`), open plugin schema, and on-demand extensions |
 | [`getcairnos/desktop`](https://github.com/getcairnos/desktop) | **Desktop Companion** | Desktop companion tool for LAN device discovery, local status sync, and quick management |
 | [`getcairnos/extension`](https://github.com/getcairnos/extension) | **Browser Extension** | Lightweight browser companion for live status overview, quick policy switching, and admin shortcuts |
 
