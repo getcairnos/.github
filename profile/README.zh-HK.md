@@ -75,6 +75,7 @@
 ## 生態與入口
 
 - 系統與韌體主倉：[`getcairnos/router`](https://github.com/getcairnos/router/blob/main/README.zh-HK.md) · 韌體下載與更新日誌：[Releases](https://github.com/getcairnos/router/releases)
+- 首批支援機型：LinkEase EasePi R1（ARM64，純有線）、Cudy TR3600（無線）
 - 應用市集與插件生態：[`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.zh-HK.md) · 官方索引：[`registry.json`](https://github.com/getcairnos/apps/blob/main/registry.json)
 - 電腦助手、瀏覽器插件：規劃中
 - 問題回饋：[Issues](https://github.com/getcairnos/router/issues) · 開源合規與第三方聲明：[OPEN_SOURCE_COMPLIANCE.md](https://github.com/getcairnos/router/blob/main/docs/OPEN_SOURCE_COMPLIANCE.md)

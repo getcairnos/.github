@@ -74,6 +74,7 @@ Full steps: **[Quick Start](https://github.com/getcairnos/router/blob/main/docs/
 ## Ecosystem and links
 
 - System and firmware: [`getcairnos/router`](https://github.com/getcairnos/router/blob/main/README.en.md) · downloads and changelog: [Releases](https://github.com/getcairnos/router/releases)
+- First supported devices: LinkEase EasePi R1 (ARM64, wired-only), Cudy TR3600 (wireless)
 - App market and plugins: [`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.en.md) · official index: [`registry.json`](https://github.com/getcairnos/apps/blob/main/registry.json)
 - Desktop companion and browser extension: planned
 - Feedback: [Issues](https://github.com/getcairnos/router/issues) · open-source compliance: [OPEN_SOURCE_COMPLIANCE.md](https://github.com/getcairnos/router/blob/main/docs/OPEN_SOURCE_COMPLIANCE.md)
