@@ -12,7 +12,7 @@
 
 # CairnOS — The Smart Routing OS Built for AI
 
-**The routing network that shows AI the way. A waymarker at every fork. Every AI flow takes its own path.**
+**The routing system that shows AI the way. A waymarker at every fork. Every AI flow takes its own path.**
 
 </div>
 
