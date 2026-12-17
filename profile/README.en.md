@@ -20,7 +20,7 @@
 
 > **The biggest fear of tinkering with a router is bringing down your entire office or home network.** Traditional router systems suffer from fragile cores and conflicting plugins—one bad install can crash the whole network. **CairnOS solves this from the architecture up:**
 
-## Three Core Pillars
+## Four Core Pillars
 
 ### 1. Microkernel Architecture: Rock-Solid Stability—Tinker Without Breaking the Network
 Built on the mature OpenWrt ecosystem, the **CairnOS Microkernel** cleanly isolates the core networking base from upper-layer extensions. With a lean, conflict-free core, configuration snapshots, and one-click undo recovery, your router stays rock-solid and online 24/7 no matter how much you customize it.
@@ -31,11 +31,15 @@ On top of the microkernel, CairnOS exposes clean standard interfaces and **MCP c
 ### 3. One-Click AI Custom Plugins: Need a Feature? Have AI Build It
 Love customizing or need a specialized workflow? No need to wait for official updates or gamble on conflicting third-party packages. Built on CairnOS's open plugin specification, **have AI generate your own custom plugin in one click**—running isolated without touching the core OS, hot-updatable without reflashing firmware, and cleanly removable with zero leftovers.
 
+### 4. Multi-Mode AI Access, Compute Sharing, Long-Connection Protection & Full-Link Cost Control
+- **Multi-Mode Access & Desktop Compute Sharing**: Native dual OpenAI and Anthropic local endpoints unify cloud models and LAN self-hosted models (Ollama / LM Studio) for one-click setup in Claude Code, Cursor, Windsurf, and Cherry Studio. Pair with the Desktop Companion to share idle LAN computers as online compute nodes (zero firewall ports opened), with per-device sub-keys and 6-digit self-service pairing across LAN or remote mesh networks.
+- **Long-Connection Protection**: Eliminates hard streaming timeouts with 15-second event-boundary-safe SSE heartbeats, single-flight deduplication, disconnect grace resumption, and short-window zero-cost replay—long reasoning runs never drop, and retries never double-charge.
+- **Full-Link Cost Saving & Anti-Overspend Guardrails**: Automatic Prompt cache breakpoint injection and sticky session routing maximize upstream cache hits; multi-provider list-price & peak/off-peak/Batch accounting, hard daily/monthly budgets across global/device/scene/account/provider dimensions, and five anomaly & cache-waste radars automatically alert or circuit-break runaway spend.
+
 ## Enterprise-Grade Capabilities
 
 - **Ready Out of the Box**: The "100-Point AI Guardian" health dashboard gives instant visibility; both the App Store and Cairn AI Assistant ship as decoupled default core plugins—enabled at factory with hot updates, and freely toggleable on demand.
 - **Anti-Drift & Zero-Leak Perimeter**: 1-to-1 exit IP anchoring with sub-second circuit breaking on unexpected drift (prefer clean cutoff over silent drift), 5-minute active witness checks with exportable zero-leak witness reports, bidirectional `MAC↔IP` anti-drift locks, new-device admission approval, and multi-subnet isolation.
-- **Precision AI Spend Accounting & Anti-Burn Radar**: Tamper-free byte-level passthrough, real-time multi-provider list-price accounting, peak/off-peak & Batch billing accuracy, in-flight reservation, and four spend anomaly radars (spike alerts, retry-loop deduplication, long-thinking monitoring, and Cache-miss Top 10).
 
 ## The Story Behind `Cairn`
 
