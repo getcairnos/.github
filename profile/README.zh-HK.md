@@ -77,4 +77,5 @@
 - 系統與韌體主倉：[`getcairnos/router`](https://github.com/getcairnos/router/blob/main/README.zh-HK.md) · 韌體下載與更新日誌：[Releases](https://github.com/getcairnos/router/releases)
 - 應用市集與插件生態：[`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.zh-HK.md) · 官方索引：[`registry.json`](https://github.com/getcairnos/apps/blob/main/registry.json)
 - 電腦助手：[`getcairnos/desktop`](https://github.com/getcairnos/desktop) · 瀏覽器插件：[`getcairnos/extension`](https://github.com/getcairnos/extension)
+- 交流與試用：成蹊 Telegram 社群（連結待補）
 - 問題回饋：[Issues](https://github.com/getcairnos/router/issues) · 開源合規與第三方聲明：[OPEN_SOURCE_COMPLIANCE.md](https://github.com/getcairnos/router/blob/main/docs/OPEN_SOURCE_COMPLIANCE.md)

@@ -76,4 +76,5 @@ Full steps: **[Quick Start](https://github.com/getcairnos/router/blob/main/docs/
 - System and firmware: [`getcairnos/router`](https://github.com/getcairnos/router/blob/main/README.en.md) · downloads and changelog: [Releases](https://github.com/getcairnos/router/releases)
 - App market and plugins: [`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.en.md) · official index: [`registry.json`](https://github.com/getcairnos/apps/blob/main/registry.json)
 - Desktop companion: [`getcairnos/desktop`](https://github.com/getcairnos/desktop) · browser extension: [`getcairnos/extension`](https://github.com/getcairnos/extension)
+- Community & trials: Cairn Telegram community (link to be added)
 - Feedback: [Issues](https://github.com/getcairnos/router/issues) · open-source compliance: [OPEN_SOURCE_COMPLIANCE.md](https://github.com/getcairnos/router/blob/main/docs/OPEN_SOURCE_COMPLIANCE.md)
