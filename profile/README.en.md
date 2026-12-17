@@ -44,9 +44,9 @@ Open standard interfaces and MCP, with a web UI built for AI structured recognit
 *Evidence: every AI write returns a structured change receipt, with spotlight jump-to-verify on the exact setting — fully inspectable and reversible.*
 
 ### Thrifty · Use AI without wincing at the bill
-Idle computers on your LAN become online compute nodes. Cache hits get optimized automatically so long conversations cost less. Real-time multi-dimensional accounting meets hard budget caps, with alerts or breakers on abnormal spend. Long reasoning doesn't get cut off, and a retry doesn't cost you twice.
+Local models running on computers in your home or office (such as Ollama or vLLM) plug in alongside cloud models. Cache hits get optimized automatically so long conversations cost less. Real-time multi-dimensional accounting meets hard budget caps, with alerts or breakers on abnormal spend. Long reasoning doesn't get cut off, and a retry doesn't cost you twice.
 
-*Evidence: native OpenAI and Anthropic dual-protocol local endpoints, unified cloud and self-hosted models (Ollama / LM Studio), 15-second SSE event-boundary heartbeat, single-flight dedupe, graceful reconnect with short-window zero-cost replay, peak/off-peak and Batch accounting, five-signal spend radar.*
+*Evidence: native OpenAI and Anthropic dual-protocol local endpoints, unified cloud and self-hosted models (Ollama, vLLM and more), 15-second SSE event-boundary heartbeat, single-flight dedupe, graceful reconnect with short-window zero-cost replay, peak/off-peak and Batch accounting, five-signal spend radar.*
 
 ## More than saving — build the feature you want
 
