@@ -78,4 +78,7 @@
 - 首批支援機型：LinkEase EasePi R1（ARM64，純有線）、Cudy TR3600（無線）
 - 應用市集與插件生態：[`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.zh-HK.md) · 官方索引：[`registry.json`](https://github.com/getcairnos/apps/blob/main/registry.json)
 - 電腦助手、瀏覽器插件：規劃中
+- Telegram 官方發佈頻道：[@getcairnos](https://t.me/getcairnos)，第一時間取得版本發佈、更新日誌及新機型適配消息
+- Telegram 官方交流群：[@getcairnos_chat](https://t.me/getcairnos_chat)，使用解答及經驗交流
+- Telegram 自助助手：[@cairnos_bot](https://t.me/cairnos_bot)，查看示範、支援機型及申請試用
 - 問題回饋：[Issues](https://github.com/getcairnos/router/issues) · 開源合規與第三方聲明：[OPEN_SOURCE_COMPLIANCE.md](https://github.com/getcairnos/router/blob/main/docs/OPEN_SOURCE_COMPLIANCE.md)
