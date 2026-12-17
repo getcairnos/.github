@@ -25,7 +25,7 @@
 ## 你會遇到的三個時刻
 
 - 安裝了一個插件，全家斷網，視像會議斷線、網上課堂卡頓；
-- 想讓某部裝置單獨走一條線路，翻遍後台卻看不懂滿屏網絡參數；
+- 想改一個網絡設定，又怕改錯後連後台都進不去；
 - AI 工具越用越順手，月底帳單卻嚇一跳，還查不出開支花在哪裡。
 
 傳統路由器把"穩"押在每個插件都不出錯上——一處崩潰，全網癱瘓。
@@ -34,9 +34,9 @@
 ## 三個記得住的理由
 
 ### 穩 · 怎麼折騰都不崩
-核心網絡底座與上層擴充徹底隔離，裝錯插件不會拖垮全網；設定快照加撤回修改，改壞了秒級復原。配合 1 對 1 出口 IP 錨定與異常漂移秒級熔斷，寧願斷網也不亂漂。7×24 小時穩穩在線。
+核心網絡底座與上層擴充徹底隔離，裝錯插件不會拖垮全網；設定快照加撤回修改，改壞了隨時可以退回。改網絡設定有 60 秒確認期，未確認便自動還原；升級後自檢不合格，自動退回上一版。7×24 小時穩穩在線。
 
-*證據：OpenWrt 生態上的微核心架構、雙向 `MAC ↔ IP` 反漂移鎖、5 分鐘主動見證巡檢與零洩漏見證報告、新裝置入網審批與多網段隔離。*
+*證據：OpenWrt 生態上的精簡核心 + 插件獨立沙箱架構、插件崩潰自動熔斷、獨立看門狗回滾、升級簽名校驗與上線自檢、連續啟動異常自動進入安全模式、雙 WAN 主備自動切換。*
 
 ### 智 · 說人話，AI 就能配
 開放標準介面與 MCP 能力，管理後台專為 AI 做了結構化識別。無須懂網絡參數，用日常語言講需求，AI 直接排查與設定；每一步白盒透明、可點進去核驗，改錯了撤回修改。
@@ -76,5 +76,5 @@
 
 - 系統與韌體主倉：[`getcairnos/router`](https://github.com/getcairnos/router/blob/main/README.zh-HK.md) · 韌體下載與更新日誌：[Releases](https://github.com/getcairnos/router/releases)
 - 應用市集與插件生態：[`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.zh-HK.md) · 官方索引：[`registry.json`](https://github.com/getcairnos/apps/blob/main/registry.json)
-- 電腦助手：[`getcairnos/desktop`](https://github.com/getcairnos/desktop) · 瀏覽器插件：[`getcairnos/extension`](https://github.com/getcairnos/extension)
+- 電腦助手、瀏覽器插件：規劃中
 - 問題回饋：[Issues](https://github.com/getcairnos/router/issues) · 開源合規與第三方聲明：[OPEN_SOURCE_COMPLIANCE.md](https://github.com/getcairnos/router/blob/main/docs/OPEN_SOURCE_COMPLIANCE.md)

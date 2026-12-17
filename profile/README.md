@@ -25,7 +25,7 @@
 ## 你会遇到的三个时刻
 
 - 装了个插件，全家断网，线上会议掉线、孩子的网课卡住；
-- 想给某台设备单独走条线路，翻遍后台看不懂满屏网络参数；
+- 想改个网络设置，又怕改错了把自己锁在门外，连后台都进不去；
 - AI 工具越用越顺手，月底账单却吓一跳，还查不出钱花在哪。
 
 传统路由器把"稳"押在每个插件都不出错上——一处崩，全网瘫。
@@ -34,9 +34,9 @@
 ## 三个记得住的理由
 
 ### 稳 · 怎么折腾都不崩
-核心网络底座与上层扩展彻底隔离，装错插件不会拖垮全网；配置快照加撤回修改，改坏了秒级恢复。配合 1 对 1 出口 IP 锚定与异常漂移秒级熔断，宁可断网也不乱漂。7×24 小时稳稳在线。
+核心网络底座与上层扩展彻底隔离，装错插件不会拖垮全网；配置快照加撤回修改，改坏了随时能退回。改网络有 60 秒确认期，没确认就自动还原；升级后自检不过关，自动回到上一版。7×24 小时稳稳在线。
 
-*证据：OpenWrt 生态上的微内核架构、双向 `MAC ↔ IP` 反漂移锁、5 分钟主动见证巡检与零泄漏见证报告、新设备入网审批与多网段隔离。*
+*证据：OpenWrt 生态上的精简核心 + 插件独立沙箱架构、插件崩溃自动熔断、独立看门狗回滚、升级签名校验与上线自检、连续启动异常自动进入安全模式、双 WAN 主备自动切换。*
 
 ### 智 · 说人话，AI 就能配
 开放标准接口与 MCP 能力，管理后台专为 AI 做了结构化识别。不必懂网络参数，用大白话讲需求，AI 直接排查与配置；每一步白盒透明、可点进去核验，改错了撤回修改。
@@ -76,5 +76,5 @@
 
 - 系统与固件主仓：[`getcairnos/router`](https://github.com/getcairnos/router) · 固件下载与更新日志：[Releases](https://github.com/getcairnos/router/releases)
 - 应用市场与插件生态：[`getcairnos/apps`](https://github.com/getcairnos/apps) · 官方索引：[`registry.json`](https://github.com/getcairnos/apps/blob/main/registry.json)
-- 电脑助手：[`getcairnos/desktop`](https://github.com/getcairnos/desktop) · 浏览器插件：[`getcairnos/extension`](https://github.com/getcairnos/extension)
+- 电脑助手、浏览器插件：规划中
 - 问题反馈：[Issues](https://github.com/getcairnos/router/issues) · 开源合规与第三方声明：[OPEN_SOURCE_COMPLIANCE.md](https://github.com/getcairnos/router/blob/main/docs/OPEN_SOURCE_COMPLIANCE.md)

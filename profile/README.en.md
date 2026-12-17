@@ -18,14 +18,14 @@
 
 > In one line: a router brave enough to let AI take the wheel, stable enough to survive anything you throw at it, and smart enough to keep your AI spend in check. Tell it what you need in plain language. If something goes wrong, take it back.
 
-**The routing system that shows AI the way.** Self-evident routing. Independent paths for every device. A router's job is to pick the right path and keep the network steady — no noise, no drama. That idea is how we build the system, and where the name comes from.
+**The routing system that shows AI the way.** Self-evident routing. A router's job is to pick the right path and keep the network steady — no noise, no drama. That idea is how we build the system, and where the name comes from.
 
 ---
 
 ## Three moments you know too well
 
 - Install one plugin and the whole house loses internet — the meeting drops, the kids' class freezes;
-- You just want one device on its own line, but the backend is a wall of parameters you'd rather not touch;
+- You want to change one network setting, but you're afraid one mistake will lock you out of the admin page;
 - Your AI tools get more useful every month, until the bill arrives — and you can't tell where the money went.
 
 A traditional router bets on every plugin behaving. One bad actor takes down everything.
@@ -34,9 +34,9 @@ Cairn changes the bet: errors can't reach the core, AI does the work for you, an
 ## Three reasons to remember it
 
 ### Steady · Tinker all you want, it won't crash
-The core network base is fully isolated from everything on top. A bad plugin can't take down the whole network; configuration snapshots and undo put things back in seconds. With 1:1 egress-IP anchoring and second-level drift circuit-breaking, it would rather drop the link than drift. Steady, 7×24.
+The core network base is fully isolated from everything on top. A bad plugin can't take down the whole network; configuration snapshots and undo let you roll back any change. Network changes come with a 60-second confirmation window and restore themselves if you don't confirm; an upgrade that fails its post-install self-check rolls back to the previous version. Steady, 7×24.
 
-*Evidence: microkernel architecture on OpenWrt, two-way `MAC ↔ IP` anti-drift lock, 5-minute active attestation patrol with zero-leak reports, new-device approval and multi-segment isolation.*
+*Evidence: a lean core with per-plugin sandboxes on OpenWrt, automatic circuit-breaking for crashing plugins, an independent rollback watchdog, signed upgrades with post-install self-check, automatic safe mode after repeated failed boots, dual-WAN active/standby failover.*
 
 ### Smart · Plain language is enough
 Open standard interfaces and MCP, with a web UI built for AI structured recognition. You don't need to know network parameters — say what you need and AI investigates and configures. Every step is a transparent white box you can open and verify, and undo a change when you want.
@@ -75,5 +75,5 @@ Full steps: **[Quick Start](https://github.com/getcairnos/router/blob/main/docs/
 
 - System and firmware: [`getcairnos/router`](https://github.com/getcairnos/router/blob/main/README.en.md) · downloads and changelog: [Releases](https://github.com/getcairnos/router/releases)
 - App market and plugins: [`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.en.md) · official index: [`registry.json`](https://github.com/getcairnos/apps/blob/main/registry.json)
-- Desktop companion: [`getcairnos/desktop`](https://github.com/getcairnos/desktop) · browser extension: [`getcairnos/extension`](https://github.com/getcairnos/extension)
+- Desktop companion and browser extension: planned
 - Feedback: [Issues](https://github.com/getcairnos/router/issues) · open-source compliance: [OPEN_SOURCE_COMPLIANCE.md](https://github.com/getcairnos/router/blob/main/docs/OPEN_SOURCE_COMPLIANCE.md)
